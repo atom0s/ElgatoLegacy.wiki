@@ -43,7 +43,7 @@ If you wish to place the Elgato install somewhere else then you can do so now. G
 Almost done! Now we need to install ElgatoLegacy. This step is very simple. 
 
 1. Open the ElgatoLegacy file you downloaded in your extraction program of choice. (Windows, WinZip, WinRar, 7Zip, etc.)
-2. Open the Elgato folder located at: `C:\Elgato\extracted\Elgato\`
+2. Open the Elgato folder located at: `C:\Elgato\extracted\Elgato\StreamDeck`
 3. Drag and drop the files from the ElgatoLegacy zip file into the Elgato folder.
 4. You're done!
 
